@@ -1,0 +1,22 @@
+{
+  "platforms": ["tiktok", "youtube_shorts", "instagram_reels"],
+  "subtitles": true,
+  "portrait_layout": "crop",
+  "clips": [
+    {"id": "sideways", "title": "Getting to space is easy. Staying there is the hard part.",
+     "start": 7.48, "end": 35.0, "hook": "Space is only 100 km up",
+     "cover_title": "Rockets go SIDEWAYS",
+     "caption": "Most of a rocket's fuel isn't spent going up. Here's why. 🚀",
+     "tags": ["space", "rockets", "aerospace", "science"]},
+    {"id": "shovel", "title": "My internship mistake: the world's most expensive shovel",
+     "start": 36.0, "end": 61.36, "hook": "One flipped sign cost a week",
+     "cover_title": "The most expensive shovel",
+     "caption": "Check your signs. Then check them again. 😅",
+     "tags": ["engineering", "internship", "storytime", "aerospace"]},
+    {"id": "study", "title": "Should you study aerospace engineering?",
+     "start": 61.36, "end": 85.3, "hook": "Only if you LOVE math",
+     "cover_title": "Should you study aerospace?",
+     "caption": "My honest answer for anyone thinking about aerospace engineering.",
+     "tags": ["college", "aerospace", "engineering", "careeradvice"]}
+  ]
+}

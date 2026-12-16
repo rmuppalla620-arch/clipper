@@ -1,0 +1,8 @@
+.venv/
+.models/
+.autoclip-data/
+work/
+output/
+test/
+.env
+__pycache__/
